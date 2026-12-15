@@ -1,10 +1,10 @@
-\# Electronics \& Robotics Help Desk
+# Electronics \& Robotics Help Desk
 
-\## AI-Powered Technical Assistant
+## AI-Powered Technical Assistant
 
 
 
-\### 1. Project Overview
+### 1. Project Overview
 
 
 
@@ -16,53 +16,53 @@ The application helps users understand electronics, robotics, and computer visio
 
 
 
-\### 2. Main Features
+### 2. Main Features
 
 
 
-\- Technical question answering.
+- Technical question answering.
 
-\- PDF document retrieval.
+- PDF document retrieval.
 
-\- Source references for retrieved information.
+- Source references for retrieved information.
 
-\- Ohm's Law calculations.
+- Ohm's Law calculations.
 
-\- Current and power calculations.
+- Current and power calculations.
 
-\- HC-SR04 ultrasonic distance calculations.
+- HC-SR04 ultrasonic distance calculations.
 
-\- Save Calculation Note functionality.
+- Save Calculation Note functionality.
 
-\- Interactive Streamlit user interface.
-
-
-
-\### 3. Technologies Used
+- Interactive Streamlit user interface.
 
 
 
-\- Python
-
-\- Streamlit
-
-\- Retrieval-Augmented Generation (RAG)
-
-\- AI Agents
-
-\- MCP Tools
-
-\- PDF Processing
-
-\- Sentence Transformers
-
-\- BM25 Search
-
-\- Hybrid Search
+### 3. Technologies Used
 
 
 
-\### 4. Project Documents
+- Python
+
+- Streamlit
+
+- Retrieval-Augmented Generation (RAG)
+
+- AI Agents
+
+- MCP Tools
+
+- PDF Processing
+
+- Sentence Transformers
+
+- BM25 Search
+
+- Hybrid Search
+
+
+
+### 4. Project Documents
 
 
 
@@ -70,17 +70,17 @@ The application uses technical documents related to:
 
 
 
-\- HC-SR04 Ultrasonic Sensor
+- HC-SR04 Ultrasonic Sensor
 
-\- ESP32-S3 Microcontroller
+- ESP32-S3 Microcontroller
 
-\- OpenCV Computer Vision
+- OpenCV Computer Vision
 
-\- TB6612FNG Motor Driver
+- TB6612FNG Motor Driver
 
 
 
-\### 5. Group Members and Responsibilities
+### 5. Group Members and Responsibilities
 
 
 
@@ -96,7 +96,7 @@ The application uses technical documents related to:
 
 
 
-\### 6. Individual Understanding Questions and Answers
+### 6. Individual Understanding Questions and Answers
 
 
 
@@ -104,11 +104,11 @@ Each group member should understand their assigned responsibilities and the over
 
 
 
-\#### A. Rafi Haider – Development and MVP
+#### A. Rafi Haider – Development and MVP
 
 
 
-\*\*Q1. What is Streamlit, and why is it used in this project?\*\*
+**Q1. What is Streamlit, and why is it used in this project?**
 
 
 
@@ -116,7 +116,7 @@ Answer: Streamlit is a Python framework used to create interactive web applicati
 
 
 
-\*\*Q2. What is Retrieval-Augmented Generation (RAG)?\*\*
+**Q2. What is Retrieval-Augmented Generation (RAG)?**
 
 
 
@@ -124,7 +124,7 @@ Answer: RAG is a technique that retrieves relevant information from external doc
 
 
 
-\*\*Q3. How does the application retrieve information from PDF documents?\*\*
+**Q3. How does the application retrieve information from PDF documents?**
 
 
 
@@ -132,7 +132,7 @@ Answer: The application extracts text from PDF files, divides it into smaller ch
 
 
 
-\*\*Q4. What is the purpose of the `search\_documents` tool?\*\*
+**Q4. What is the purpose of the `search\_documents` tool?**
 
 
 
@@ -140,7 +140,7 @@ Answer: It searches the stored technical document chunks and returns relevant in
 
 
 
-\*\*Q5. How does the Ohm's Law calculator work?\*\*
+**Q5. How does the Ohm's Law calculator work?**
 
 
 
@@ -148,7 +148,7 @@ Answer: It uses Ohm's Law, V = I × R, to calculate voltage, current, or resista
 
 
 
-\*\*Q6. What is the purpose of the HC-SR04 distance calculation tool?\*\*
+**Q6. What is the purpose of the HC-SR04 distance calculation tool?**
 
 
 
@@ -156,7 +156,7 @@ Answer: It calculates the distance measured by the HC-SR04 ultrasonic sensor usi
 
 
 
-\*\*Q7. How does the Streamlit application communicate with AI Agent tools?\*\*
+**Q7. How does the Streamlit application communicate with AI Agent tools?**
 
 
 
@@ -164,11 +164,11 @@ Answer: The application sends user requests to the AI agent. The agent can selec
 
 
 
-\#### B. Muhammed Bilal – Evaluation and Performance
+#### B. Muhammed Bilal – Evaluation and Performance
 
 
 
-\*\*Q1. What is software testing?\*\*
+**Q1. What is software testing?**
 
 
 
@@ -176,7 +176,7 @@ Answer: Software testing is the process of checking an application to identify e
 
 
 
-\*\*Q2. What is the difference between functional testing and performance testing?\*\*
+**Q2. What is the difference between functional testing and performance testing?**
 
 
 
@@ -184,7 +184,7 @@ Answer: Functional testing checks whether application features work correctly. P
 
 
 
-\*\*Q3. How were the 15 internal test cases performed?\*\*
+**Q3. How were the 15 internal test cases performed?**
 
 
 
@@ -192,7 +192,7 @@ Answer: The developer tested the application using different technical questions
 
 
 
-\*\*Q4. What does retrieval accuracy mean?\*\*
+**Q4. What does retrieval accuracy mean?**
 
 
 
@@ -200,7 +200,7 @@ Answer: Retrieval accuracy describes how effectively a system finds relevant inf
 
 
 
-\*\*Q5. What is the System Usability Scale (SUS)?\*\*
+**Q5. What is the System Usability Scale (SUS)?**
 
 
 
@@ -208,7 +208,7 @@ Answer: SUS is a standard questionnaire containing 10 statements used to measure
 
 
 
-\*\*Q6. What problems were identified during testing?\*\*
+**Q6. What problems were identified during testing?**
 
 
 
@@ -216,7 +216,7 @@ Answer: Some technical answers contained inaccuracies, one OpenCV thresholding q
 
 
 
-\*\*Q7. How can the accuracy of RAG responses be improved?\*\*
+**Q7. How can the accuracy of RAG responses be improved?**
 
 
 
@@ -224,11 +224,11 @@ Answer: Accuracy can be improved by using better document chunking, relevant emb
 
 
 
-\#### C. Khuaima Ahmad – Documentation and Presentation
+#### C. Khuaima Ahmad – Documentation and Presentation
 
 
 
-\*\*Q1. What is the main objective of this project?\*\*
+**Q1. What is the main objective of this project?**
 
 
 
@@ -236,7 +236,7 @@ Answer: The main objective is to develop an AI-powered assistant that helps user
 
 
 
-\*\*Q2. What are the major components of the application?\*\*
+**Q2. What are the major components of the application?**
 
 
 
@@ -244,7 +244,7 @@ Answer: The main components are the Streamlit interface, RAG document retrieval 
 
 
 
-\*\*Q3. Which technologies were used in the project?\*\*
+**Q3. Which technologies were used in the project?**
 
 
 
@@ -252,7 +252,7 @@ Answer: Python, Streamlit, RAG, sentence-transformer embeddings, BM25 search, hy
 
 
 
-\*\*Q4. What is the role of technical PDF documents?\*\*
+**Q4. What is the role of technical PDF documents?**
 
 
 
@@ -260,7 +260,7 @@ Answer: Technical PDFs provide reference information about sensors, microcontrol
 
 
 
-\*\*Q5. What are the main features of the application?\*\*
+**Q5. What are the main features of the application?**
 
 
 
@@ -268,7 +268,7 @@ Answer: The application supports technical question answering, PDF retrieval, so
 
 
 
-\*\*Q6. What improvements are required before deployment?\*\*
+**Q6. What improvements are required before deployment?**
 
 
 
@@ -276,7 +276,7 @@ Answer: Retrieval accuracy, answer reliability, source display, mathematical for
 
 
 
-\*\*Q7. What are the limitations of the current system?\*\*
+**Q7. What are the limitations of the current system?**
 
 
 
@@ -284,15 +284,15 @@ Answer: The system may sometimes retrieve incomplete information, generate inacc
 
 
 
-\### 7. How to Run the Application
+### 7. How to Run the Application
 
 
 
-1\. Open the project directory.
+1. Open the project directory.
 
-2\. Activate the Python virtual environment.
+2. Activate the Python virtual environment.
 
-3\. Run the following command:
+3. Run the following command:
 
 
 
@@ -304,7 +304,7 @@ streamlit run app.py
 
 
 
-4\. Open the local URL displayed in the terminal, usually:
+4. Open the local URL displayed in the terminal, usually:
 
 
 
@@ -316,7 +316,7 @@ http://localhost:8501
 
 
 
-\### 8. Testing and Evaluation
+### 8. Testing and Evaluation
 
 
 
@@ -327,22 +327,21 @@ A total of 15 internal test cases were performed by the project developer.
 Testing covered:
 
 
+- Technical document retrieval.
 
-\- Technical document retrieval.
+- Electronics calculations.
 
-\- Electronics calculations.
+- Ultrasonic distance calculations.
 
-\- Ultrasonic distance calculations.
+- AI Agent tool execution.
 
-\- AI Agent tool execution.
+- Calculation note saving.
 
-\- Calculation note saving.
-
-\- Response quality and source availability.
-
+- Response quality and source availability.
 
 
-\*\*Internal Testing and Formal User Evaluation are two separate activities.\*\*
+
+**Internal Testing and Formal User Evaluation are two separate activities.**
 
 
 
@@ -358,7 +357,7 @@ No formal SUS score, five-user success rate, or participant satisfaction result 
 
 
 
-\### 9. Identified Issues and Improvements
+### 9. Identified Issues and Improvements
 
 
 
@@ -378,31 +377,31 @@ No formal SUS score, five-user success rate, or participant satisfaction result 
 
 
 
-\### 10. Future Work
+### 10. Future Work
 
 
 
-\- Improve document retrieval accuracy.
+- Improve document retrieval accuracy.
 
-\- Improve answer reliability and technical grounding.
+- Improve answer reliability and technical grounding.
 
-\- Display relevant sources consistently.
+- Display relevant sources consistently.
 
-\- Improve mathematical formatting.
+- Improve mathematical formatting.
 
-\- Reduce repeated responses.
+- Reduce repeated responses.
 
-\- Complete five independent user sessions.
+- Complete five independent user sessions.
 
-\- Collect consent and SUS questionnaire responses.
+- Collect consent and SUS questionnaire responses.
 
-\- Analyze evaluation results.
+- Analyze evaluation results.
 
-\- Deploy the application after final testing.
+- Deploy the application after final testing.
 
 
 
-\### 11. Conclusion
+### 11. Conclusion
 
 
 
@@ -422,17 +421,17 @@ Further improvements and formal user evaluation are required before final deploy
 
 
 
-\---
+---
 
 
 
-\*\*Project:\*\* Electronics \& Robotics Help Desk – AI-Powered Technical Assistant  
+**Project:** Electronics \& Robotics Help Desk – AI-Powered Technical Assistant  
 
-\*\*Team Members:\*\* Rafi Haider, Muhammed Bilal, Khuaima Ahmad  
+**Team Members:** Rafi Haider, Muhammed Bilal, Khuaima Ahmad  
 
-\*\*Project Phase:\*\* Week 12  
+**Project Phase:** Week 12  
 
-\*\*Internal Test Cases:\*\* 15  
+**Internal Test Cases:** 15  
 
-\*\*Formal User Evaluation:\*\* Pending
+**Formal User Evaluation:** Pending
 
