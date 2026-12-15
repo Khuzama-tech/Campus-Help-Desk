@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+feedback.jsonl
+calculation_notes.txt
