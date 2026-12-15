@@ -14,7 +14,13 @@ The Electronics \& Robotics Help Desk is an AI-powered technical assistant devel
 
 The application helps users understand electronics, robotics, and computer vision concepts. It uses Retrieval-Augmented Generation (RAG) to retrieve information from technical PDF documents and AI Agent tools to perform calculations.
 
+## 🚀 Live Application
 
+**Try Campus Help Desk here:**
+
+[Open Campus Help Desk](https://campus-app-desk-dkf8s5yafcbmscgnmxkrmc.streamlit.app/)
+
+The application is deployed on Streamlit Community Cloud.
 
 ### 2. Main Features
 
