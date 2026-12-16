@@ -25,16 +25,14 @@ The application is deployed on Streamlit Community Cloud.
 ## Application Screenshots
 
 ### 1. Home Page
-![Campus Help Desk Home Page](<img width="959" height="539" alt="Screenshot 2026-12-16 060754" src="https://github.com/user-attachments/assets/2fa2c1ff-fad9-4da9-8304-2fecdd586a99" />.png
+![Campus Help Desk Home Page](<img width="959" height="539" alt="Screenshot 2026-12-16 060754" src="https://github.com/user-attachments/assets/ea9677c2-346b-43e5-a836-ca982020f45a" />
 )
 
 ### 2. AI-Generated Answer
-![Campus Help Desk Answer](<img width="959" height="503" alt="Screenshot 2026-12-16 061014" src="https://github.com/user-attachments/assets/3830d0e1-3b8a-42ed-96da-94a8f0cff92e" />.png
-)
+![Campus Help Desk Answer]()
 
 ### 3. Retrieved Document Sources
-![Retrieved Sources](<img width="959" height="511" alt="Screenshot 2026-12-16 060844" src="https://github.com/user-attachments/assets/6ae84f48-f2c8-4054-b572-f9a0b4d38465" />.png
-)
+![Retrieved Sources]()
 
 
 ### 2. Main Features
