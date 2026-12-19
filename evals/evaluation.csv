@@ -1,0 +1,4 @@
+question,expected_source,expected_page,expected_answer
+"What is the HC-SR04 working voltage?","HC_SR04_Datasheet.pdf",1,"5V"
+"What is the ESP32-S3 operating voltage?","esp32-s3_datasheet_en1.pdf",1,"3.3V"
+"What is the TB6612FNG motor driver?","TB6612FNG_Datasheet.pdf",1,"Dual DC motor driver"
