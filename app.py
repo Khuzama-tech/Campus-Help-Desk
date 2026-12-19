@@ -1,15 +1,13 @@
+
 from monitoring.logs import log_event
 import time
 import streamlit as st
 import os
-
-if "GROQ_API_KEY" in st.secrets:
-    os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
-
 import product
 import json
 import re
 from datetime import datetime
+
 
 # ==========================================
 # PAGE CONFIGURATION
@@ -28,6 +26,15 @@ st.info(
     "Ask questions about ESP32, sensors, motor drivers, "
     "OpenCV, and other electronics and robotics topics."
 )
+
+
+# ==========================================
+# API KEY CONFIGURATION
+# ==========================================
+
+if "GROQ_API_KEY" in st.secrets:
+    os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+
 
 # ==========================================
 # PRIVACY AND FEEDBACK LOGGING
@@ -73,6 +80,12 @@ def save_feedback(question, feedback):
     with open(LOG_FILE, "a", encoding="utf-8") as file:
         file.write(json.dumps(record) + "\n")
 
+    # Structured monitoring log: do not include question text
+    log_event(
+        "user_feedback",
+        feedback=feedback
+    )
+
 
 # ==========================================
 # ANSWER FORMATTING
@@ -113,6 +126,7 @@ if "last_answer" not in st.session_state:
 if "cancellation_message" not in st.session_state:
     st.session_state.cancellation_message = False
 
+
 # ==========================================
 # SIDEBAR
 # ==========================================
@@ -143,6 +157,8 @@ with st.sidebar:
         st.session_state.pending_action = None
         st.session_state.last_question = ""
         st.session_state.last_answer = None
+
+        log_event("chat_cleared")
 
         st.rerun()
 
@@ -202,9 +218,16 @@ if question:
 
                 history = st.session_state.messages[:-1][-8:]
 
+                # Measure response time
+                start_time = time.perf_counter()
+
                 result = product.answer(
                     question,
                     history=history
+                )
+
+                latency_ms = round(
+                    (time.perf_counter() - start_time) * 1000
                 )
 
                 answer_text = result.get(
@@ -214,6 +237,18 @@ if question:
 
                 sources = result.get("sources", [])
                 pending_action = result.get("pending_action")
+
+                # ==========================================
+                # TASK 5.1: STRUCTURED ANSWER LOGGING
+                # ==========================================
+
+                log_event(
+                    "answer",
+                    latency_ms=latency_ms,
+                    sources=len(sources),
+                    question_len=len(question),
+                    answer_len=len(answer_text)
+                )
 
                 # Display AI answer
                 st.markdown(format_answer(answer_text))
@@ -261,6 +296,12 @@ if question:
                     "Please try again."
                 )
 
+                # Log error type without sensitive information
+                log_event(
+                    "application_error",
+                    error_type=type(error).__name__
+                )
+
                 st.error(error_message)
 
                 print(
@@ -306,6 +347,12 @@ if st.session_state.pending_action:
 
                     action_result = product.execute_action(action)
 
+                    # Log successful action without its private content
+                    log_event(
+                        "action_executed",
+                        status="success"
+                    )
+
                     st.success(action_result)
 
                     st.session_state.messages.append({
@@ -315,6 +362,11 @@ if st.session_state.pending_action:
                     })
 
                 except Exception as error:
+
+                    log_event(
+                        "action_error",
+                        error_type=type(error).__name__
+                    )
 
                     st.error(
                         "The action could not be completed. "
@@ -333,6 +385,8 @@ if st.session_state.pending_action:
 
         if st.button("Cancel Action"):
 
+            log_event("action_cancelled")
+
             st.session_state.pending_action = None
             st.session_state.cancellation_message = True
 
@@ -348,6 +402,7 @@ if st.session_state.cancellation_message:
     st.info("Action cancelled. No action was executed.")
 
     st.session_state.cancellation_message = False
+
 
 # ==========================================
 # USER FEEDBACK
