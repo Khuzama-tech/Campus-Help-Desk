@@ -1,4 +1,5 @@
-
+from monitoring.logs import log_event
+import time
 import streamlit as st
 import os
 
